@@ -1,0 +1,20 @@
+# Sidequest Farming Lab
+
+> Practical AI projects from Dean's Sidequest Farming Lab. The guides are plain Markdown. Each includes sample inputs and a way to check the result.
+
+## Projects
+
+- [Weekly report](https://raw.githubusercontent.com/dvaknin001/sidequest-farming-lab/main/projects/weekly-report/README.md): Compare sales, orders and average order value across two weeks.
+- [Quote follow-up](https://raw.githubusercontent.com/dvaknin001/sidequest-farming-lab/main/projects/quote-follow-up/README.md): Decide when to follow up on a quote and when to stop.
+- [Inbox sorting](https://raw.githubusercontent.com/dvaknin001/sidequest-farming-lab/main/projects/inbox-sorting/README.md): Route sample requests and flag missing details.
+
+## Weekly report files
+
+- [Two sample weeks](https://raw.githubusercontent.com/dvaknin001/sidequest-farming-lab/main/projects/weekly-report/sample.csv)
+- [Python implementation](https://raw.githubusercontent.com/dvaknin001/sidequest-farming-lab/main/projects/weekly-report/report.py)
+- [Tests](https://raw.githubusercontent.com/dvaknin001/sidequest-farming-lab/main/projects/weekly-report/test_report.py)
+
+## Index
+
+- [Machine-readable catalog](https://raw.githubusercontent.com/dvaknin001/sidequest-farming-lab/main/catalog.json)
+- [Interactive demos](https://lab.sidequestfarming.com/#demo)

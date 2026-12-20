@@ -1,0 +1,31 @@
+{
+  "version": 1,
+  "lab": "https://lab.sidequestfarming.com/#demo",
+  "projects": [
+    {
+      "id": "weekly-report",
+      "title": "Weekly report",
+      "summary": "Compare sales, orders and average order value across two weeks.",
+      "guide": "https://raw.githubusercontent.com/dvaknin001/sidequest-farming-lab/main/projects/weekly-report/README.md",
+      "files": [
+        "https://raw.githubusercontent.com/dvaknin001/sidequest-farming-lab/main/projects/weekly-report/sample.csv",
+        "https://raw.githubusercontent.com/dvaknin001/sidequest-farming-lab/main/projects/weekly-report/report.py",
+        "https://raw.githubusercontent.com/dvaknin001/sidequest-farming-lab/main/projects/weekly-report/test_report.py"
+      ]
+    },
+    {
+      "id": "quote-follow-up",
+      "title": "Quote follow-up",
+      "summary": "Decide when to follow up on a quote and when to stop.",
+      "guide": "https://raw.githubusercontent.com/dvaknin001/sidequest-farming-lab/main/projects/quote-follow-up/README.md",
+      "files": []
+    },
+    {
+      "id": "inbox-sorting",
+      "title": "Inbox sorting",
+      "summary": "Route sample requests and flag missing details.",
+      "guide": "https://raw.githubusercontent.com/dvaknin001/sidequest-farming-lab/main/projects/inbox-sorting/README.md",
+      "files": []
+    }
+  ]
+}
